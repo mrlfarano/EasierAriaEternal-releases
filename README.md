@@ -49,6 +49,8 @@ Rules the app enforces: `url` must be a release asset of this repository; `file`
 Scripts must not speak in chat. Never change an already-published entry's `url`/`sha256` in place: publish a new
 asset tag and bump `version`.
 
-To add or update a script, put the `.lua` file in this repo's source (`checks/shared/` in the main repository) with
-a first line `-- Title: summary`, plus `-- Version:`, `-- MinApp:` and `-- Author:` headers, then run
-`UpdateProbe --build-feed library.json <folder>` to regenerate this file.
+To add or update a script, put the `.lua` file in the main repository's `checks/shared/` with a first line
+`-- Title: summary`, plus `-- Version:`, `-- MinApp:` and `-- Author:` headers, then run `checks/publish-library.sh`
+there. It syntax-checks the script with the real interpreter, regenerates and validates this file, uploads the asset
+to the `library-v*` release and commits the result here. A script that changed under an existing tag is refused —
+bump its `-- Version:` and pass `--tag library-v<N+1>`.
