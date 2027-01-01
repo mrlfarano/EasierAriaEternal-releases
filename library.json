@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "scripts": [
+    {
+      "id": "auto-heal",
+      "title": "Auto Heal",
+      "summary": "bandage yourself from a hotbar slot whenever health drops below a threshold.",
+      "author": "mrlfarano",
+      "category": "Combat",
+      "file": "auto-heal.lua",
+      "version": "1.0.0",
+      "minApp": "1.8.5",
+      "bytes": 2004,
+      "sha256": "95b228c286d8388faf23633a37e4aeefe032370329932956107feb5d7743160b",
+      "url": "https://github.com/mrlfarano/EasierAriaEternal-releases/releases/download/library-v1/auto-heal.lua"
+    }
+  ]
+}
