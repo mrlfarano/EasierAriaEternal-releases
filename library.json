@@ -13,6 +13,19 @@
       "bytes": 2004,
       "sha256": "95b228c286d8388faf23633a37e4aeefe032370329932956107feb5d7743160b",
       "url": "https://github.com/mrlfarano/EasierAriaEternal-releases/releases/download/library-v1/auto-heal.lua"
+    },
+    {
+      "id": "lumberjack",
+      "title": "Lumberjack",
+      "summary": "fell nearby trees with your hatchet and stop when your backpack is full.",
+      "author": "mrlfarano",
+      "category": "Combat",
+      "file": "lumberjack.lua",
+      "version": "1.0.0",
+      "minApp": "1.8.5",
+      "bytes": 11571,
+      "sha256": "aeceb685a18d7f9e98a94b542a05dc4e14f69c5c7a84a13dc6c9f6e30ca80dc0",
+      "url": "https://github.com/mrlfarano/EasierAriaEternal-releases/releases/download/library-v1/lumberjack.lua"
     }
   ]
 }
