@@ -15,6 +15,19 @@
       "url": "https://github.com/mrlfarano/EasierAriaEternal-releases/releases/download/library-v1/auto-heal.lua"
     },
     {
+      "id": "fishing-2",
+      "title": "Fishing 2.0",
+      "summary": "adaptive casts, fish/hour and automatic defense against nearby monsters on damage.",
+      "author": "mrlfarano",
+      "category": "Gathering",
+      "file": "fishing-2.lua",
+      "version": "2.0.0",
+      "minApp": "1.8.5",
+      "bytes": 30263,
+      "sha256": "0171b5384d8bfef5ba2667691334a8677527a11e2b84cfdf1a5c41e2d8d62a7a",
+      "url": "https://github.com/mrlfarano/EasierAriaEternal-releases/releases/download/library-v1/fishing-2.lua"
+    },
+    {
       "id": "lumberjack",
       "title": "Lumberjack",
       "summary": "fell nearby trees with your hatchet and stop when your backpack is full.",
